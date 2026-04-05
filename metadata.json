@@ -1,0 +1,5 @@
+{
+  "name": "ScrollPath",
+  "description": "A knowledge RPG that turns your library into a personal progression system. Earn XP by reading books, level up, and unlock titles.",
+  "requestFramePermissions": []
+}
